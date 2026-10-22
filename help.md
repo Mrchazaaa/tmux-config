@@ -7,6 +7,12 @@ WINDOWS
   Ctrl+b p       Previous window
   Ctrl+b ,       Rename window
 
+SESSIONS
+  Ctrl+b s       Session picker: list sessions (expand to see windows),
+                 arrows to move, Enter to switch
+  Ctrl+b w       Use this instead on Windows with psmux (session/window tree)
+  Ctrl+b d       Detach session
+
 PANES
   Ctrl+b %       Split vertically
   Ctrl+b "       Split horizontally
@@ -18,7 +24,6 @@ PANES
   Ctrl+b Space   Cycle layouts (side by side <-> stacked, etc.)
 
 MY NOTES
-  Ctrl+b d       Detach session
   Ctrl+b [       Enter copy mode
   Ctrl+b ?       Built-in key bindings
   Ctrl+b h       Open this help in a popup
