@@ -7,11 +7,26 @@ WINDOWS
   Ctrl+b p       Previous window
   Ctrl+b ,       Rename window
 
+  Reorder windows in the current session (press Enter after each command)
+  Ctrl+b :  move-window -t 3     Move current window to index 3 (must be empty)
+  Ctrl+b :  swap-window -t 3     Swap current window with window 3
+  Ctrl+b :  swap-window -t -     Swap current window with previous window
+  Ctrl+b :  swap-window -t +     Swap current window with next window
+  Ctrl+b :  move-window -r       Close numbering gaps, keeping current order
+
 SESSIONS
   Ctrl+b s       Session picker: list sessions (expand to see windows),
                  arrows to move, Enter to switch
   Ctrl+b w       Use this instead on Windows with psmux (session/window tree)
   Ctrl+b d       Detach session
+
+  Ctrl+b $       Rename session
+  Ctrl+b :  attach-session -c "/path/to/project"
+                 Change this session's starting directory; Ctrl+b c uses it
+                 for future windows. Existing panes keep their directories.
+  Ctrl+b :  new-window -c "/path/to/project"
+                 Use a different directory for just one new window
+  Running cd in a pane alone does not change the session's starting directory.
 
 PANES
   Ctrl+b %       Split vertically
