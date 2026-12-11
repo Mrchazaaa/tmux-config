@@ -26,7 +26,15 @@ SESSIONS
                  for future windows. Existing panes keep their directories.
   Ctrl+b :  new-window -c "/path/to/project"
                  Use a different directory for just one new window
-  Running cd in a pane alone does not change the session's starting directory.
+   Running cd in a pane alone does not change the session's starting directory.
+
+RELOADING TMUX CONFIG
+  Ctrl+b :  source-file ~/.config/tmux/tmux-config/.tmux.conf
+                  Reload config on the tmux server; it applies to all sessions
+                  managed by that server. Existing sessions and panes stay open.
+  From a shell, run: tmux source-file ~/.config/tmux/tmux-config/.tmux.conf
+  To fully restart the server instead, detach all sessions and run
+  `tmux kill-server`, then start tmux again. This closes every session/pane.
 
 PANES
   Ctrl+b %       Split vertically
